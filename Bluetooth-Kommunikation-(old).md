@@ -1,9 +1,4 @@
 TODO: 
-- [ ] Neue Geräte verbinden 
-- [ ] Verbundene Geräte finden
-- [ ] Verbindung zu gefunden Geräten automatisch aufbauen
-- [ ] Daten übertragen
-
 ## Die Bluetooth Kommunikation erfolgt über ein Scatternet. 
 
 ![Scatternet](uploads/2c264af154d5fe7a3e17a1ca664983d6/Scatternet.png)
