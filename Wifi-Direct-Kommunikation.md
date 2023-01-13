@@ -68,4 +68,5 @@ Im Zustand "NOT_CONNECTED" ist keine Verbindung zwischen dem Server und dem Clie
 ## Zusammenfassung
 Zusammenfassend verwendet die App Wifi P2P, um eine Verbindung zwischen Geräten herzustellen und Daten über Sockets zu synchronisieren. Die App verwendet mehrere Nachrichten und Threads, um die Kommunikation zu verwalten und die Daten zwischen den Geräten synchron zu halten. Die Nachricht "CONNECTED" dient dazu, den Client darüber zu informieren, dass die Verbindung erfolgreich hergestellt wurde, die Nachricht "SYNC_ALL" dient zur Synchronisierung der Daten zwischen den beiden Geräten und der UpdateThread dient dazu, die Daten ständig zwischen den Geräten zu aktualisieren.
 
-Alle genannten Klassen befinden sich im Package [wg-shopping.app.src.main.java.com.example.communityshopping.communication](https://github.com/Faroesne/wg-shopping/tree/main/app/src/main/java/com/example/communityshopping/communication)
+Alle genannten Klassen befinden sich im Package:
+ [wg-shopping.app.src.main.java.com.example.communityshopping.communication](https://github.com/Faroesne/wg-shopping/tree/main/app/src/main/java/com/example/communityshopping/communication)
