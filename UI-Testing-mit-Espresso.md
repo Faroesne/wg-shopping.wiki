@@ -21,7 +21,7 @@ Espresso's leichte und erweiterbare API, die automatische Synchronisation von Te
 
 5. Letztendlich sollte man die Espresso Dependencies in build.gradle setzen. 
 
-##**Ablauf der Tests**
+## **Ablauf der Tests**
 
 Alle Tests werden der Reihenfolge nach ausgeführt und überprüfen ob die Basis Funktionalität der App korrekt funktioniert.
 
