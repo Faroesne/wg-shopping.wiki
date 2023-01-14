@@ -9,10 +9,11 @@ Espresso's leichte und erweiterbare API, die automatische Synchronisation von Te
 1. Als erstes ändert man die Project Perspective im Project Fenster.
 
   
-2. Wichtig hierbei ist es ein app/src/androidTest/java Ordner zu haben. Dies ist die Default Location für die instrumentation tests.
+2. Wichtig hierbei ist es ein app/src/androidTest/java Ordner zu haben. Dies ist die Default Location für die Instrumentation Tests.
 
   
-3. Noch ein wichtiger Punkt wäre es die "Android Support Repository" version 15+ installiert zu haben. [Ganz wichtig das Kotlin Gradle Plugin muss mindestens auf version 1.7.20 sein]
+3. Noch ein wichtiger Punkt wäre es die "Android Support Repository" Version 15+ installiert zu haben. 
+[Ganz wichtig das Kotlin Gradle Plugin muss mindestens auf Version 1.7.20 sein]
 
    
 4. Es wird empfohlen die Animationen vom Gerät/Emulator auszuschalten. Unter der Kategorie Developer Options in den Einstellungen sollten diese 3 Funktionen deaktiviert werden.
