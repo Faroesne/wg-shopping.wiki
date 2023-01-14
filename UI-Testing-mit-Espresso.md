@@ -8,17 +8,31 @@ Espresso's leichte und erweiterbare API, die automatische Synchronisation von Te
 
 1. Als erstes ändert man die Project Perspective im Project Fenster.
 
-   ![image](uploads/96fdf576602efe38000878ec981d00da/image.png)
+  
 2. Wichtig hierbei ist es ein app/src/androidTest/java Ordner zu haben. Dies ist die Default Location für die instrumentation tests.
 
-   ![image](uploads/4c4c746c9f3ebd06b3d851444ec7cb83/image.png)
-3. Noch ein wichtiger Punkt wäre es die "Android Support Repository" version 15+ installiert zu haben.
+  
+3. Noch ein wichtiger Punkt wäre es die "Android Support Repository" version 15+ installiert zu haben. [Ganz wichtig das Kotlin Gradle Plugin muss mindestens auf version 1.7.20 sein]
 
-   ![image](uploads/710e984908a1c15bc5d684fdbb91327b/image.png)
+   
 4. Es wird empfohlen die Animationen vom Gerät/Emulator auszuschalten. Unter der Kategorie Developer Options in den Einstellungen sollten diese 3 Funktionen deaktiviert werden.
 
-   ![image](uploads/6ee3cb867032a45ccb5bc8d5beffba72/image.png)
+   
 
 5. Letztendlich sollte man die Espresso Dependencies in build.gradle setzen. 
 
-   ![image](uploads/5559778eec0b15ce1a7c62a5275edc5b/image.png)
+##**Ablauf der Tests**
+
+Alle Tests werden der Reihenfolge nach ausgeführt und überprüfen ob die Basis Funktionalität der App korrekt funktioniert.
+
+Der erste Test führt eine simple Abfrage und vergleicht ob die View die gezeigt wird der richtigen entspricht.
+
+Der zweite Test fügt einen Item der Liste hinzu mit dem Namen "Eier" und bestätigt dies.
+
+Der dritte Test überprüft ob die Funktionalität des Entfernens eines Items korrekt abläuft.
+
+Der vierte Test fügt wieder einen Item hinzu, bestätigt den Einkauf und schaltet in die nächste Ansicht weiter.
+
+Der fünfte und letzte Test überprüft ob die Funktionalität des Archivs implementiert wurde und checkt ob die Werte korrekt angezeigt werden.
+
+  
